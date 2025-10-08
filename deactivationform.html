@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Deactivation</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f9fc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .deactivation-form {
+        background: white;
+        padding: 20px 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 350px;
+    }
+    h2 {
+        margin-bottom: 10px;
+        color: #dc3545;
+        font-size: 20px;
+    }
+    label {
+        font-size: 14px;
+        font-weight: bold;
+    }
+    select, textarea, input[type="password"], button {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+    textarea {
+        resize: vertical;
+        min-height: 80px;
+    }
+    button {
+        background-color: #dc3545;
+        color: white;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #b52b3a;
+    }
+    .note {
+        font-size: 12px;
+        color: #777;
+    }
+</style>
+</head>
+<body>
+
+<div class="deactivation-form">
+    <h2>Deactivate Account</h2>
+    <form action="/deactivate" method="post">
+        <label for="reason">Reason for Deactivation:</label>
+        <select id="reason" name="reason" required>
+            <option value="">-- Select a reason --</option>
+            <option value="privacy">Privacy concerns</option>
+            <option value="not_useful">Not useful</option>
+            <option value="too_expensive">Too expensive</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="comments">Additional Comments (optional):</label>
+        <textarea id="comments" name="comments" placeholder="Your feedback helps us improve..."></textarea>
+
+        <label for="password">Confirm Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+        <p class="note">Once your account is deactivated, you will lose access to all your data. This action cannot be undone.</p>
+
+        <!-- Simple confirmation using required checkbox -->
+        <label>
+            <input type="checkbox" name="confirm" required>
+            I understand and want to deactivate my account.
+        </label>
+
+        <button type="submit">Deactivate Account</button>
+    </form>
+</div>
+
+</body>
+</html>

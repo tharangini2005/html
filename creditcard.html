@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Credit Card Fraud Detection</title>
+</head>
+<body>
+    <h2>Fraud Detection Form</h2>
+    <form action="/predict" method="post">
+        <label>Card Type:</label>
+        <select name="CardType">
+            <option>Visa</option>
+            <option>MasterCard</option>
+            <option>Amex</option>
+            <option>Rupay</option>
+        </select><br><br>
+
+        <label>Transaction Amount:</label>
+        <input type="number" name="TransactionAmount" step="0.01"><br><br>
+
+        <label>Transaction Time:</label>
+        <input type="text" name="TransactionTime"><br><br>
+
+        <label>Location:</label>
+        <input type="text" name="Location"><br><br>
+
+        <label>International Transaction?</label>
+        <select name="IsInternational">
+            <option>Yes</option>
+            <option>No</option>
+        </select><br><br>
+
+        <input type="submit" value="Check Fraud">
+    </form>
+
+    {% if prediction_text %}
+        <h3>{{ prediction_text }}</h3>
+    {% endif %}
+</body>
+</html>

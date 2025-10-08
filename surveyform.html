@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-bottom: 15px;
+      transition: border 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border: 1px solid #2575fc;
+      outline: none;
+    }
+
+    .radio-group, .checkbox-group {
+      margin-bottom: 15px;
+    }
+
+    .radio-group label, .checkbox-group label {
+      font-weight: normal;
+      margin-right: 15px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2575fc;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1b5cd6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Survey Form</h2>
+    <form>
+      <!-- Name -->
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <!-- Email -->
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <!-- Age -->
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" placeholder="Enter your age">
+
+      <!-- Gender -->
+      <label>Gender</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+
+      <!-- Dropdown -->
+      <label for="role">Which best describes you?</label>
+      <select id="role" name="role">
+        <option value="">-- Select an option --</option>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="developer">Developer</option>
+        <option value="other">Other</option>
+      </select>
+
+      <!-- Checkbox -->
+      <label>Which topics are you interested in?</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="topics" value="html"> HTML</label>
+        <label><input type="checkbox" name="topics" value="css"> CSS</label>
+        <label><input type="checkbox" name="topics" value="javascript"> JavaScript</label>
+        <label><input type="checkbox" name="topics" value="python"> Python</label>
+      </div>
+
+      <!-- Feedback -->
+      <label for="feedback">Additional Feedback</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here..."></textarea>
+
+      <!-- Submit -->
+      <button type="submit">Submit Survey</button>
+    </form>
+  </div>
+
+</body>
+</html>

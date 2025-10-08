@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Canvas 2D</title>
+    <style>
+      body {
+        background-color: aliceblue;
+        text-align: center;
+        font-family: Arial, sans-serif;
+      }
+      h1 {
+        color: darkblue;
+      }
+      canvas {
+        border: 1px solid black;
+        background-color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Canvas 2D Shapes Example</h1>
+    <canvas id="myCanvas" width="500" height="400"></canvas>
+
+    <script>
+      var c = document.getElementById("myCanvas");
+      var ctx = c.getContext("2d");
+
+      // Rectangle
+      ctx.fillStyle = "lightgreen";
+      ctx.fillRect(50, 50, 120, 80);
+
+      // Circle
+      ctx.beginPath();
+      ctx.arc(300, 90, 40, 0, 2 * Math.PI);
+      ctx.fillStyle = "orange";
+      ctx.fill();
+
+      // Line
+      ctx.beginPath();
+      ctx.moveTo(50, 200);
+      ctx.lineTo(400, 200);
+      ctx.strokeStyle = "red";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      // Text
+      ctx.font = "20px Arial";
+      ctx.fillStyle = "darkgreen";
+      ctx.fillText("Canvas Shapes", 180, 300);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Enrollment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            border-color: red;
+        }
+
+        h1 {
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="text"],
+        input[type="email"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        input[type="checkbox"],
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+        .button {
+            margin-top: 20px;
+            padding: 10px 15px;
+            background-color: #28a745;
+            color: white;
+        }
+        </style>
+</head>
+<body>
+    <form action="enrollmentConfirmation.html" method="post">
+        <h1>Course Enrollment</h1>
+        <label for="studentName">Student Name:</label>
+        <input type="text" id="courseName" name="courseName" required><br><br>
+        <label for="studentName">Roll Number</label>
+        <input type="text" id="rollNumber" name="rollNumber" required><br><br>
+        <label for="studentName">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="courseName">Course selection:</label><br><br>
+        <select id="courseSelection" name="courseSelection" required>
+            <input type="checkbox" id="course1" name="course1" value="course1"> 
+            <option value="course1">COMPUTER SCIENCE ENGINNERING</option>
+            <input type="checkbox" id="course2" name="course2" value="course2">
+            <option value="course2">COMPUTER SCIENCE ENGINNERING WITH BLOCKCHAIN</option>
+            <input type="checkbox" id="course3" name="course3" value="course3">
+            <option value="course3">COMPUTR SCIENCE ENGINEERING WITH ARTIFICIAL INTELLIGENCE</option>
+            <input type="checkbox" id="course4" name="course4" value="course4">
+            <option value="course4">COMPUTR SCIENCE ENGINEERING WITH DATA SCIENCE</option>
+            <input type="checkbox" id="course5" name="course5" value="course5">
+             <option value="course5">COMPUTR SCIENCE ENGINEERING WITH INFORMATION TECHNOLOGY</option>
+            <input type="checkbox" id="course6" name="course6" value="course6">
+            <option value="course6">MATH FOR COMPUTING</option>
+            </select><br><br>
+
+        <label for="courseName">Mode of Study</label><br><br>
+            <input type="radio" id="fullTime" name="modeOfStudy" value="fullTime">
+<select id="modeOfStudy" name="modeOfStudy" required>
+            <option value="fullTime">Full Time</option>
+            <input type="radio" id="partTime" name="modeOfStudy" value="partTime">
+            <option value="partTime">Part Time</option>
+            <input type="radio" id="hybrid" name="modeOfStudy" value="hybrid">
+            <option value="hybrid">hybrid</option>
+        </select><br><br>
+        <button type="submit">submit</button>
+    </form>
+    
+</body>
+</html>

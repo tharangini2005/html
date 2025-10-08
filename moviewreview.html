@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f9fc;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    .review-form {
+        background: white;
+        padding: 20px 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        max-width: 400px;
+        width: 100%;
+    }
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 15px;
+    }
+    label {
+        font-weight: bold;
+        font-size: 14px;
+        display: block;
+        margin-top: 10px;
+    }
+    input, select, textarea, button {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+    textarea {
+        resize: vertical;
+        min-height: 80px;
+    }
+    button {
+        background: #ff6600;
+        color: white;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+    button:hover {
+        background: #e65c00;
+    }
+</style>
+</head>
+<body>
+
+<div class="review-form">
+    <h2>Movie Review</h2>
+    <form action="/submit-review" method="post">
+        <label for="movie">Movie Name:</label>
+        <input type="text" id="movie" name="movie" placeholder="Enter movie title" required>
+
+        <label for="reviewer">Your Name:</label>
+        <input type="text" id="reviewer" name="reviewer" placeholder="Enter your name" required>
+
+        <label for="rating">Rating:</label>
+        <select id="rating" name="rating" required>
+            <option value="">-- Select Rating --</option>
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Very Good</option>
+            <option value="3">⭐⭐⭐ Good</option>
+            <option value="2">⭐⭐ Fair</option>
+            <option value="1">⭐ Poor</option>
+        </select>
+
+        <label for="review">Your Review:</label>
+        <textarea id="review" name="review" placeholder="Write your thoughts..." required></textarea>
+
+        <button type="submit">Submit Review</button>
+    </form>
+</div>
+
+</body>
+</html>
